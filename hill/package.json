@@ -1,0 +1,15 @@
+{
+  "name": "hill-climb-racer-2d",
+  "version": "1.0.0",
+  "description": "2D Hill Climb Racing game with 10 cars, 10 maps, spec-only upgrades, and EN/RU localization",
+  "scripts": {
+    "build": "echo 'Static www/index.html ready'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

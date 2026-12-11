@@ -1,0 +1,6 @@
+{
+  "appId": "com.hillclimbracer.game",
+  "appName": "Hill Climb Racer 2D",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
